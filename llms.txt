@@ -9,6 +9,8 @@
 > against a server's published presence filter LOCALLY (over @forgesworn/tessera-kit). No
 > storage, no UI, no graph traversal — those are explicit non-goals.
 
+Needs: Node.js 22+ or a browser. Pure functions with no network and no storage of their own; works with Nostr keys. No money, no account.
+
 kenspeckle is a protocol-neutral TypeScript library for VERIFIED RELATIONSHIPS:
 `kin` (family — mutual + guardianship), `kith` (mutually verified via ECDH +
 spoken-token words), `ken` (one-way recognised public keys). ESM-only, Node ≥ 22.

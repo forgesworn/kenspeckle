@@ -2,6 +2,8 @@
 
 **Verified relationships across three social distances — `kin` (family), `kith` (mutually verified), `ken` (one-way recognised) — with the handshake, bond ceremony, ken trust-store, local presence discovery, and invite flows. Protocol-neutral, pure functions, no storage, no graph traversal.**
 
+**Needs:** Node.js 22+ or a browser. Pure functions with no network and no storage of their own; works with Nostr keys. No money, no account.
+
 [![npm](https://img.shields.io/npm/v/%40forgesworn%2Fkenspeckle)](https://www.npmjs.com/package/%40forgesworn%2Fkenspeckle)
 [![licence](https://img.shields.io/npm/l/%40forgesworn%2Fkenspeckle)](https://github.com/forgesworn/kenspeckle/blob/main/LICENSE)
 ![TypeScript](https://img.shields.io/badge/TypeScript-native-blue)
